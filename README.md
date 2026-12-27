@@ -1,11 +1,25 @@
 # create-reactor
 
+<div align="center">
+
+**Choose your stack. Start with the app.**
+
+<img src="docs/brand/scaffold-flow.webp" width="880" alt="A 3D terminal with preset choices feeds a colorful configuration ribbon into an open folder of source files, which becomes a React browser window. Conceptual illustration, not a live build result.">
+
+Choose a preset or flags → scaffold project files → install and check the build when enabled.
+
+[Quick start](#quick-start) · [Presets](#presets-one-answer-instead-of-twelve) · [Stack options](#everything-it-can-set-up) · [CLI flags](#all-flags) · [License](./LICENSE)
+
+</div>
+
 [![npm version](https://img.shields.io/npm/v/create-reactor.svg)](https://www.npmjs.com/package/create-reactor)
 [![npm downloads](https://img.shields.io/npm/dm/create-reactor.svg)](https://www.npmjs.com/package/create-reactor)
 [![license](https://img.shields.io/npm/l/create-reactor.svg)](./LICENSE)
 [![node](https://img.shields.io/node/v/create-reactor.svg)](https://nodejs.org)
 
-Your personal React project generator. Answer a few questions — or pick a preset — and get a fully wired-up modern stack. No more repeating boilerplate.
+Your personal React project generator. Answer a few questions, choose a preset, or compose your stack with flags; create-reactor writes a modern project with matching source files, configuration and setup instructions. No more repeating boilerplate.
+
+## Quick start
 
 ```sh
 npm create reactor@latest my-app
@@ -100,7 +114,7 @@ create-reactor my-app --preset saas
 
 ## Notes
 
-- **Verification built in**: every generation ends with a real `build` (+ tests when selected), so you know the project works before you open it.
+- **Verification built in**: after installing dependencies, create-reactor runs a real `build` and the selected sample tests. Check the reported results; `--no-install` or `--no-verify` skips that verification.
 - **Supply-chain protection** is on by default — generated projects refuse to install packages younger than 7 days (the window in which malicious versions are caught). Disable with `--no-secure`.
 - **Convex / Clerk / Stripe / etc. logins** can't be automated — the generated README and terminal output give you the exact steps and every `.env` placeholder is pre-created.
 - The generator always installs `@latest` of everything, so it never goes stale.
