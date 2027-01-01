@@ -140,3 +140,21 @@ lib/templates/
   extras.mjs                # table/motion/vitest/husky/ci/sentry templates
   readme.mjs                # generated README + next-steps checklist
 ```
+
+## Product information, privacy and responsible use
+
+### About and privacy
+
+create-reactor is a local command-line project generator, not a hosted service or an account provider. It prompts for a project name, configuration and package-manager choices and writes files to the chosen local project directory. The generator does not need an account. Depending on the flags, it can start subprocesses to install dependencies, fetch shadcn/ui components, initialize tools, verify a build, and initialize and commit local Git files. Those subprocesses inherit the local environment (including any configured credentials) and can make network requests or run package code. Registries, proxies, package managers and third-party tools may process connection or usage information according to their own policies. Do not supply secrets unnecessarily; review the generated files, package scripts and third-party dependencies before using them. For a scaffold without dependency installation or Git initialization, use `--no-install --no-git --no-verify` after obtaining the generator; this does not promise that downloading the generator is offline.
+
+### Cookies and generated applications
+
+The CLI is not a browser service and does not set browser cookies. Generated applications may use cookies, local storage, authentication, payments, analytics, error reporting, mapping, AI calls or other services depending on the selected stack. The generator itself does not create provider accounts or establish production data processing terms. Before deploying a generated app, its operator must identify actual providers, categories of data, purposes, retention/deletion controls and support/privacy contacts; configure authentication, telemetry and consent appropriately; and publish its own accessible notice and terms. Do not treat starter templates as a compliance certificate.
+
+### License and use
+
+The generator is distributed under the existing [MIT license](./LICENSE). Keep its required notices and review dependencies, copied assets, generated code, service terms and their separate licensing obligations. No new license or restriction is imposed by this information. Obtain permission for any third-party assets or data. Verify a generated project before production use; the MIT warranty and liability terms remain unchanged. The generator's security cooldown reduces some dependency risk but does not prove dependencies are safe.
+
+### Security, accessibility and support
+
+Do not post credentials, confidential source, private build output or exploitable details in public issues. Use a private reporting channel with the maintainer for suspected vulnerabilities; if private vulnerability reporting is unavailable, ask for an appropriate channel without disclosing the vulnerability. For ordinary bugs, use [GitHub Issues](https://github.com/AnshRoshan/create-reactor/issues) with a minimal sanitized reproduction, Node/package-manager versions, selected flags and relevant redacted errors. The terminal prompts include text labels; assistive-technology behavior has not been independently certified. Noninteractive flags can reduce prompt interaction. Generated frontends still require independent keyboard, screen reader, contrast and reduced-motion acceptance. Support is best effort, not a guaranteed service agreement.
